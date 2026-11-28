@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 51039,
-    "video": 109131.78000000001,
-    "total": 160170.77999999997
+    "video": 118035.31000000001,
+    "total": 169074.30999999997
   },
   "transactions": [
     {
@@ -206,7 +206,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-11-28T10:05:05.891Z"
+    },
+    {
+      "id": "opay:9890d7f7-7439-4fee-8d65-e1523f5c5b41",
+      "type": "video",
+      "amount": 8903.53,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-28T16:49:42.465Z"
     }
   ],
-  "updatedAt": "2026-11-28T10:05:05.891Z"
+  "updatedAt": "2026-11-28T16:49:42.465Z"
 }
