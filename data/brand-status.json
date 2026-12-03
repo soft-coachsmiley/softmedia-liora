@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "70d2d10f-ec9a-459e-86b4-72ebc082bdc3",
+      "brandId": "bokku",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/wB1wHb6Y/8f34194671ffac0454163c1cea15c1f3.jpg",
+      "caption": "Shop from us today",
+      "active": true,
+      "createdAt": "2026-12-03T10:25:45.501Z"
+    },
+    {
       "id": "0668795f-69a1-4174-9ab3-dc0b44b36ee0",
       "brandId": "sun-king",
       "mediaType": "image",
