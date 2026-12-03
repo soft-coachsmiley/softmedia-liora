@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "ae047609-c167-41b4-b9b2-675404f8e42a",
+      "brandId": "opay",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/MGwGJg0J/f692231702deaeec08c5b21598142b65.jpg",
+      "caption": "Bank with us",
+      "active": true,
+      "createdAt": "2026-12-03T10:29:52.888Z"
+    },
+    {
       "id": "0fc8f53d-7d2d-4eab-9d07-b20095c8b3dc",
       "brandId": "dangote",
       "mediaType": "image",
