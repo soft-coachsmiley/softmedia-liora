@@ -171,15 +171,6 @@
       "caption": "Bank with us today",
       "active": true,
       "createdAt": "2026-11-28T07:31:06.643Z"
-    },
-    {
-      "id": "67b9c683-bf89-45b3-9dc6-44d5bb3441bd",
-      "brandId": "indomie",
-      "mediaType": "image",
-      "mediaUrl": "https://i.postimg.cc/pLxV61zR/5d3e108f60cf4411383d7db9ad5cc2cd.jpg",
-      "caption": "Tasty 😋",
-      "active": true,
-      "createdAt": "2026-11-28T07:29:28.726Z"
     }
   ]
 }
