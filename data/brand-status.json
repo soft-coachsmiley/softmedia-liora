@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "dc81d755-7317-4096-b5a1-c87618e213f9",
+      "brandId": "chowdeck",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/VsxDwFh0/f50357f201f58f545aa677f7b13fc9ba.jpg",
+      "caption": "Shop from us today",
+      "active": true,
+      "createdAt": "2026-12-03T10:18:36.213Z"
+    },
+    {
       "id": "00e8c287-5586-4cd2-8070-0d86413a5e8a",
       "brandId": "interswitch",
       "mediaType": "image",
