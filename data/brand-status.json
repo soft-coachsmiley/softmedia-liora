@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "9bd22136-e7e1-4baa-a5ed-a0d886ce36e4",
+      "brandId": "kuda",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/3wnCysZw/33d11ba8f743bc10772640f7436e5703.jpg",
+      "caption": "Bank with us today",
+      "active": true,
+      "createdAt": "2026-12-03T12:49:09.718Z"
+    },
+    {
       "id": "8109280c-7be3-4e30-b1a7-e466bde1ff15",
       "brandId": "union-bank",
       "mediaType": "image",
