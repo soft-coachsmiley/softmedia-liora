@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "0668795f-69a1-4174-9ab3-dc0b44b36ee0",
+      "brandId": "sun-king",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/FRgsKpZ7/235b12e05574d301de18fa981acb5755-(1).jpg",
+      "caption": "SUN KING",
+      "active": true,
+      "createdAt": "2026-12-03T10:20:19.758Z"
+    },
+    {
       "id": "dc81d755-7317-4096-b5a1-c87618e213f9",
       "brandId": "chowdeck",
       "mediaType": "image",
