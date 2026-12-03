@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "5cce666b-9f67-4cfd-9e04-c78d6152aac7",
+      "brandId": "indomie",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/zvwsKD2M/16e577b9fc8321fa15e9ee7d1399ad09.jpg",
+      "caption": "Indomie tables",
+      "active": true,
+      "createdAt": "2026-12-03T12:28:49.400Z"
+    },
+    {
       "id": "5444ec53-c9d3-42ac-a110-5c8778673e50",
       "brandId": "moniepoint",
       "mediaType": "image",
