@@ -77,16 +77,16 @@
     "products": [
       {
         "name": "CEMENT",
-        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-2-5ecf58e5-296c-4f2d-9325-5a390e7e76b7-product-1.jpg",
-        "imagePath": "uploads/recommendations/creator-2-5ecf58e5-296c-4f2d-9325-5a390e7e76b7-product-1.jpg"
+        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-2-59141fb0-d22c-460f-80e2-d8505ee462bb-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-2-59141fb0-d22c-460f-80e2-d8505ee462bb-product-1.jpg"
       },
       {
         "name": "SUGAR",
-        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-2-5ecf58e5-296c-4f2d-9325-5a390e7e76b7-product-2.jpg",
-        "imagePath": "uploads/recommendations/creator-2-5ecf58e5-296c-4f2d-9325-5a390e7e76b7-product-2.jpg"
+        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-2-59141fb0-d22c-460f-80e2-d8505ee462bb-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-2-59141fb0-d22c-460f-80e2-d8505ee462bb-product-2.jpg"
       }
     ],
     "reward": 4750,
-    "updatedAt": "2026-12-03T10:05:49.640Z"
+    "updatedAt": "2026-12-03T10:06:41.262Z"
   }
 }
