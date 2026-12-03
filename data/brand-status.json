@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "91d42ecf-27a2-4c9d-afcc-17703ac54c0e",
+      "brandId": "uba",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/W3zz5CcJ/be639acf540e8a11ab12e69959275444.jpg",
+      "caption": "Bank with us",
+      "active": true,
+      "createdAt": "2026-12-03T12:36:44.750Z"
+    },
+    {
       "id": "0b687ab1-5c48-43b2-8428-fc2f2ba0943c",
       "brandId": "zenith-bank",
       "mediaType": "image",
