@@ -189,15 +189,6 @@
       "caption": "Tasty 😋",
       "active": true,
       "createdAt": "2026-11-28T07:29:28.726Z"
-    },
-    {
-      "id": "c6070015-17c8-433a-ae27-d16c8cce06cd",
-      "brandId": "mtn",
-      "mediaType": "image",
-      "mediaUrl": "https://i.postimg.cc/W1Mjmmy2/9517028b7074f61c16eb8ddb34362f2a.jpg",
-      "caption": "Everywhere you go",
-      "active": true,
-      "createdAt": "2026-11-28T07:27:51.667Z"
     }
   ]
 }
