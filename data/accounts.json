@@ -18,5 +18,15 @@
     "passwordHash": "1146f28fce919f85e1ace5db2274c18237dd82a84a213dbd82af82fab3a16fc9f1163ee6d6a025d5e94ec218da6e2848c03d8fa566d45f4881f7952d675edb18",
     "profileImage": "",
     "createdAt": "2026-11-27T11:22:42.921Z"
+  },
+  "wizmedia242006@gmail.com": {
+    "fullName": "Wiz Media",
+    "email": "wizmedia242006@gmail.com",
+    "country": "NG",
+    "phone": "07044121844",
+    "passwordSalt": "9148fe473486b63aacf5d07035132d51",
+    "passwordHash": "fe350103fc89aead9ecc3f3816e320dfd0540bf73113cc63bac15c93a960b75bfa00b5cc17fcabeffe0df87d7d6f5201f6027e94d04155c332b269e9b2dd0a7d",
+    "profileImage": "",
+    "createdAt": "2026-12-03T09:56:17.359Z"
   }
 }
