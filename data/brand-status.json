@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "9e837e9a-457d-4aff-ad84-a92d21aa8659",
+      "brandId": "gtbank",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/Pfb96xK3/018078cfd39a4ebd5ec9a31f8ec1adaf.jpg",
+      "caption": "Bank with us",
+      "active": true,
+      "createdAt": "2026-12-03T12:30:29.673Z"
+    },
+    {
       "id": "5cce666b-9f67-4cfd-9e04-c78d6152aac7",
       "brandId": "indomie",
       "mediaType": "image",
