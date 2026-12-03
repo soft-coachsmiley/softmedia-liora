@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "0b687ab1-5c48-43b2-8428-fc2f2ba0943c",
+      "brandId": "zenith-bank",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/DZpJFFcF/b500d8ab9410108705e1cdb55e6cc978.jpg",
+      "caption": "Bank with us",
+      "active": true,
+      "createdAt": "2026-12-03T12:35:16.218Z"
+    },
+    {
       "id": "55a73c52-566d-4930-baea-8bf6a0eac168",
       "brandId": "firstbank",
       "mediaType": "image",
