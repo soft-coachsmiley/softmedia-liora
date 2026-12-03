@@ -70,5 +70,23 @@
     ],
     "reward": 4750,
     "updatedAt": "2026-12-03T10:02:57.661Z"
+  },
+  "creator-2": {
+    "creatorId": "creator-2",
+    "creatorName": "Purple Speedy",
+    "products": [
+      {
+        "name": "CEMENT",
+        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-2-5ecf58e5-296c-4f2d-9325-5a390e7e76b7-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-2-5ecf58e5-296c-4f2d-9325-5a390e7e76b7-product-1.jpg"
+      },
+      {
+        "name": "SUGAR",
+        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-2-5ecf58e5-296c-4f2d-9325-5a390e7e76b7-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-2-5ecf58e5-296c-4f2d-9325-5a390e7e76b7-product-2.jpg"
+      }
+    ],
+    "reward": 4750,
+    "updatedAt": "2026-12-03T10:05:49.640Z"
   }
 }
