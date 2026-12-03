@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "16db7a7e-f01f-49ee-8ee4-75d9f61c6f04",
+      "brandId": "palmpay",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/mkQSrtpg/5511d5ca63e5c7ec520c75249c3ed83e.jpg",
+      "caption": "Bank with us today",
+      "active": true,
+      "createdAt": "2026-12-03T12:53:05.968Z"
+    },
+    {
       "id": "77113a89-bccd-45d7-bd02-a1117bba47d1",
       "brandId": "carbon",
       "mediaType": "image",
