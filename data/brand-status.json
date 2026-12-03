@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "5444ec53-c9d3-42ac-a110-5c8778673e50",
+      "brandId": "moniepoint",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/1tX1xZtG/75a7ef63a8a6522cd96b6e06172d1d3b.jpg",
+      "caption": "Bank with us",
+      "active": true,
+      "createdAt": "2026-12-03T12:27:16.600Z"
+    },
+    {
       "id": "ac6e994e-e566-4b30-83d0-d6e3dbfdb6a3",
       "brandId": "okash",
       "mediaType": "image",
