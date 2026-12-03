@@ -63,15 +63,6 @@
       "caption": "Bank with us",
       "active": true,
       "createdAt": "2026-11-28T07:43:28.453Z"
-    },
-    {
-      "id": "20ebc366-75fc-4710-8f16-cd450bd8b6ad",
-      "brandId": "zenith-bank",
-      "mediaType": "image",
-      "mediaUrl": "https://i.postimg.cc/zvgD9sxn/fe523570a0d654aef3cf86006460127b.jpg",
-      "caption": "Bank with us",
-      "active": true,
-      "createdAt": "2026-11-28T07:42:21.995Z"
     }
   ]
 }
