@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "ac6e994e-e566-4b30-83d0-d6e3dbfdb6a3",
+      "brandId": "okash",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/Kc13fSJN/814e00e870783b2b89677c48c4d58fd3.jpg",
+      "caption": "Get help from us",
+      "active": true,
+      "createdAt": "2026-12-03T10:32:16.762Z"
+    },
+    {
       "id": "ae047609-c167-41b4-b9b2-675404f8e42a",
       "brandId": "opay",
       "mediaType": "image",
