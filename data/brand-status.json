@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "55a73c52-566d-4930-baea-8bf6a0eac168",
+      "brandId": "firstbank",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/MT6Vq92p/b4231a5349ee0c2e997048d6a0623500.jpg",
+      "caption": "Bank with us",
+      "active": true,
+      "createdAt": "2026-12-03T12:33:45.870Z"
+    },
+    {
       "id": "47a9f98a-c0df-4fe4-8fec-5585172c11bd",
       "brandId": "access-bank",
       "mediaType": "image",
