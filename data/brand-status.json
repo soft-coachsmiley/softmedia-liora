@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "77113a89-bccd-45d7-bd02-a1117bba47d1",
+      "brandId": "carbon",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/pdXc1YG8/7ab9f1869885dbf59baaf451d5c5c10f-(1).jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-03T12:50:34.722Z"
+    },
+    {
       "id": "9bd22136-e7e1-4baa-a5ed-a0d886ce36e4",
       "brandId": "kuda",
       "mediaType": "image",
