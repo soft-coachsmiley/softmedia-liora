@@ -225,15 +225,6 @@
       "caption": "Smart phone network",
       "active": true,
       "createdAt": "2026-11-28T07:26:52.120Z"
-    },
-    {
-      "id": "6eaff621-6c7d-4385-8740-b29e5630e51c",
-      "brandId": "chowdeck",
-      "mediaType": "image",
-      "mediaUrl": "https://i.postimg.cc/VLkbVvwy/f50357f201f58f545aa677f7b13fc9ba.jpg",
-      "caption": "Shop from with today",
-      "active": true,
-      "createdAt": "2026-11-28T07:24:53.814Z"
     }
   ]
 }
