@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "47a9f98a-c0df-4fe4-8fec-5585172c11bd",
+      "brandId": "access-bank",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/15jHM1xC/2815dceba10a77a48cc3c23dc3e3b47d.jpg",
+      "caption": "Bank with us today",
+      "active": true,
+      "createdAt": "2026-12-03T12:31:56.533Z"
+    },
+    {
       "id": "9e837e9a-457d-4aff-ad84-a92d21aa8659",
       "brandId": "gtbank",
       "mediaType": "image",
