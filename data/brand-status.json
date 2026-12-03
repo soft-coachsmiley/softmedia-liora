@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "7444b8e7-439c-4f6a-92b2-b0d5f73302ee",
+      "brandId": "fcmb",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/vHt1HWht/0d940c1799a49b4384d736505dd8732e.jpg",
+      "caption": "Bank with us",
+      "active": true,
+      "createdAt": "2026-12-03T12:40:35.574Z"
+    },
+    {
       "id": "21202ecb-029e-4d47-919b-ce692bba047f",
       "brandId": "fidelity-bank",
       "mediaType": "image",
