@@ -23,17 +23,17 @@
     "products": [
       {
         "name": "VEGETABLE OIL",
-        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-1-90ce48c8-c375-4778-bac4-da1b4d6f7622-product-1.jpg",
-        "imagePath": "uploads/recommendations/creator-1-90ce48c8-c375-4778-bac4-da1b4d6f7622-product-1.jpg"
+        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-1-e0f65989-4201-40f0-bb90-caff39478aac-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-1-e0f65989-4201-40f0-bb90-caff39478aac-product-1.jpg"
       },
       {
         "name": "SPAGHETTI",
-        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-1-90ce48c8-c375-4778-bac4-da1b4d6f7622-product-2.jpg",
-        "imagePath": "uploads/recommendations/creator-1-90ce48c8-c375-4778-bac4-da1b4d6f7622-product-2.jpg"
+        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-1-e0f65989-4201-40f0-bb90-caff39478aac-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-1-e0f65989-4201-40f0-bb90-caff39478aac-product-2.jpg"
       }
     ],
     "reward": 4750,
-    "updatedAt": "2026-11-27T06:40:37.405Z"
+    "updatedAt": "2026-12-03T10:04:06.310Z"
   },
   "creator-2": {
     "creatorId": "creator-2",
