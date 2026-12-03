@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "0fc8f53d-7d2d-4eab-9d07-b20095c8b3dc",
+      "brandId": "dangote",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/52hCYPwT/719cf658078cbe555f3148d13d3a6328.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-03T10:28:06.213Z"
+    },
+    {
       "id": "70d2d10f-ec9a-459e-86b4-72ebc082bdc3",
       "brandId": "bokku",
       "mediaType": "image",
