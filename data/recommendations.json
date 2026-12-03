@@ -70,5 +70,23 @@
     ],
     "reward": 4750,
     "updatedAt": "2026-12-03T10:01:35.242Z"
+  },
+  "creator-4": {
+    "creatorId": "creator-4",
+    "creatorName": "Smart BM",
+    "products": [
+      {
+        "name": "SOLAR LAMP",
+        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-4-e00b2e15-5a1b-430b-9df2-905f0e02d53d-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-4-e00b2e15-5a1b-430b-9df2-905f0e02d53d-product-1.jpg"
+      },
+      {
+        "name": "SOLAR FAN",
+        "image": "https://raw.githubusercontent.com/soft-coachsmiley/softmedia-liora/main/uploads/recommendations/creator-4-e00b2e15-5a1b-430b-9df2-905f0e02d53d-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-4-e00b2e15-5a1b-430b-9df2-905f0e02d53d-product-2.jpg"
+      }
+    ],
+    "reward": 4750,
+    "updatedAt": "2026-12-03T10:02:57.661Z"
   }
 }
