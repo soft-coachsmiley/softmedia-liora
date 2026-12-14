@@ -28,5 +28,15 @@
     "passwordHash": "fe350103fc89aead9ecc3f3816e320dfd0540bf73113cc63bac15c93a960b75bfa00b5cc17fcabeffe0df87d7d6f5201f6027e94d04155c332b269e9b2dd0a7d",
     "profileImage": "",
     "createdAt": "2026-12-03T09:56:17.359Z"
+  },
+  "youii@gmail.com": {
+    "fullName": "Olusegun john",
+    "email": "youii@gmail.com",
+    "country": "NG",
+    "phone": "08155236955",
+    "passwordSalt": "1346ab2c833f231f9593309c2bd37136",
+    "passwordHash": "439336645ac528146646ef643426650373833aaf5e2585e30414d07a5c0c14ebf152f1b54de09209d0945dde426256fdf6caf78eafff83607580c94f7df0f78a",
+    "profileImage": "",
+    "createdAt": "2026-12-14T08:58:04.179Z"
   }
 }
